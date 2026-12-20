@@ -1573,72 +1573,6 @@ packages:
     resolution: {integrity: sha512-SledZ6XVTrtJlEs3ecDbuFWddjmc4QFCs1biOOaLjZGn6EHRwZuTJxgRN8KjHEb6a79XRIEdH9BtbFFXVelQKQ==}
 
   '@voidzero-dev/vite-plus-core@8.4.4000':
-    resolution: {integrity: sha512-KyQO3lcphbomc+nljxhhCRL8cMR5NvtwGjYz5Bqc0zXgdOX1c6n8kfnejB4dgXYCMNIiHAyU9O6rlfNQJ2Kw9A==}
-    engines: {node: ^20.19.0 || ^22.18.0 || >=24.11.0}
-    peerDependencies:
-      '@arethetypeswrong/core': ^0.18.1
-      '@types/node': ^20.19.0 || >=22.12.0
-      '@vitejs/devtools': ^0.7.1 || ^0.8.0 || ^0.9.0
-      '@volar/typescript': ~2.4.0
-      '@vue/language-core': ^3.2.0
-      esbuild: ^0.27.0 || ^0.28.0
-      jiti: '>=1.21.0'
-      less: ^4.0.0
-      publint: ^0.3.8
-      sass: ^1.70.0
-      sass-embedded: ^1.70.0
-      stylus: '>=0.54.8'
-      sugarss: ^5.0.0
-      terser: ^5.16.0
-      tsx: ^4.8.1
-      typescript: ^5.0.0 || ^6.0.0 || ^7.0.0 || ~7.1.0-0
-      unplugin-unused: '>=0.5.0'
-      unrun: '*'
-      vue-tsc: ^3.2.0
-      yaml: ^2.4.2
-    peerDependenciesMeta:
-      '@arethetypeswrong/core':
-        optional: true
-      '@types/node':
-        optional: true
-      '@vitejs/devtools':
-        optional: true
-      '@volar/typescript':
-        optional: true
-      '@vue/language-core':
-        optional: true
-      esbuild:
-        optional: true
-      jiti:
-        optional: true
-      less:
-        optional: true
-      publint:
-        optional: true
-      sass:
-        optional: true
-      sass-embedded:
-        optional: true
-      stylus:
-        optional: true
-      sugarss:
-        optional: true
-      terser:
-        optional: true
-      tsx:
-        optional: true
-      typescript:
-        optional: true
-      unplugin-unused:
-        optional: true
-      unrun:
-        optional: true
-      vue-tsc:
-        optional: true
-      yaml:
-        optional: true
-
-  '@voidzero-dev/vite-plus-core@8.4.4000':
     resolution: {integrity: sha512-730S9mt3PsJk33arao8zeVi/u0bX2IQaAs2nG84XPc/szXTjw3XBLQG9X9QjVG7YLIYs0NKHG34aNcW4mGnKWQ==}
     engines: {node: ^20.19.0 || ^22.18.0 || >=24.11.0}
     peerDependencies:
@@ -3712,31 +3646,6 @@ snapshots:
       '@vitest/pretty-format': 5.1.2
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
-
-  '@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(jiti@2.7.0)(typescript@7.1.2)':
-    dependencies:
-      '@oxc-project/runtime': 0.162.0
-      '@oxc-project/types': 0.162.0
-      lightningcss: 1.33.0
-      postcss: 8.5.35
-      tsrs: 7.1.0-rc.1
-      yuku: 0.30.1
-    optionalDependencies:
-      '@types/node': 26.6.12
-      '@voidzero-dev/vite-plus-darwin-arm64': 1.10.0
-      '@voidzero-dev/vite-plus-darwin-x64': 1.10.0
-      '@voidzero-dev/vite-plus-linux-arm64-gnu': 1.10.0
-      '@voidzero-dev/vite-plus-linux-arm64-musl': 1.10.0
-      '@voidzero-dev/vite-plus-linux-x64-gnu': 1.10.0
-      '@voidzero-dev/vite-plus-linux-x64-musl': 1.10.0
-      '@voidzero-dev/vite-plus-win32-arm64-msvc': 1.10.0
-      '@voidzero-dev/vite-plus-win32-x64-msvc': 1.10.0
-      fsevents: 2.3.3
-      jiti: 2.7.0
-      napi-windows-process-start-time: 0.1.0
-      typescript: 7.1.2
-    transitivePeerDependencies:
-      - '@yuku-toolchain/wasm'
 
   '@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(jiti@2.7.0)(typescript@7.1.2)':
     dependencies:
